@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* MAIN */
+main {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+}
+
+/* BACKGROUND */
+.container {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+}
+
+.container img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.content {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+/* FLOATING IMAGES */
+.burger {
+  position: absolute;
+  top: 7%;
+  left: 10%;
+}
+
+.tomato-1 {
+  position: absolute;
+  top: 6%;
+  left: 55%;
+}
+
+.tomato-2 {
+  position: absolute;
+  top: 49%;
+  left: 8%;
+}
+
+.pizza {
+  position: absolute;
+  top: 53%;
+  left: 67%;
+}
+
+.momo {
+  position: absolute;
+  top: 3%;
+  left: 75%;
+}
+
+.leaf {
+  position: absolute;
+  top: 71%;
+  left: 18%;
+}
+
+/* TEXT */
+.text-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.text-content h1 {
+  font-size: 64px;
+  line-height: 60px;
+  margin-bottom: 40px;
+  text-align: center;
+  color: red;
+  max-width: 550px;
+}
+
+.text-content p {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: bold;
+  text-align: center;
+  max-width: 450px;
+}
+
+/* INFO SECTION */
+.info-section {
+  display: flex;
+  margin-top: 120px;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  gap: 16px;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.info-icon {
+  height: 50px;
+  width: 50px;
+  object-fit: contain;
+}
+
+.info-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-number {
+  font-size: 24px;
+  font-weight: bold;
+  color: red;
+}
+
+.info-label {
+  font-size: 16px;
+  color: black;
+  font-weight: 500;
+}
+
+---
+
+@media (max-width: 768px) {
+
+  main {
+    min-height: 100vh;
+    height: auto;
+  }
+
+  .content {
+    padding: 20px;
+  }
+
+  .center-content {
+    width: 100%;
+  }
+
+  .text-content h1 {
+    font-size: 26px;
+    line-height: 30px;
+  }
+
+  .text-content p {
+    font-size: 15px;
+  }
+
+  .info-section {
+    flex-direction: column;
+    margin-top: 30px;
+    width: 100%;
+  }
+
+  .info-item {
+    justify-content: center;
+  }
+
+  /* hide floating images */
+  .burger,
+  .pizza,
+  .momo,
+  .leaf,
+  .tomato-1,
+  .tomato-2 {
+    display: none;
+  }
+}

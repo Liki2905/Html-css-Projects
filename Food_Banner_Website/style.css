@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-optical-sizing: auto;
+}
+main{
+    position:relative;
+    height: 100vh;
+    width:100%;
+    .container{
+        height: 100%;
+        width: 100%;
+        position:absolute;
+        img{
+            height: 100%;
+            width:100%;
+            object-fit: cover;
+        }
+    }
+    .content{
+        display: flex;
+        height: 100%;
+        width:100%;
+        justify-content: center;
+        align-items: center;
+        .burger{
+            position:absolute;
+            top: 7%;
+            left: 10%;
+            
+        }
+        .tomato-1{
+            position:absolute;
+            top: 6%;
+            bottom: 0%;
+            left: 55%;
+            right: 0%
+        }
+        .tomato-2{
+            position:absolute;
+           top: 49%;
+            bottom: 0%;
+            left: 8%;
+            right: 0%;
+        }
+        .pizza{
+            position:absolute;
+            top: 53%;
+            left: 67%;
+        }
+        .momo{
+            position:absolute;
+            top: 3%;
+            left: 75%;
+        }
+        .leaf{
+            position:absolute;
+            top: 71%;
+            bottom: 0;
+            left: 18%;
+            right: 0%
+        }
+        .text-content{
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 60px;
+            h1{
+                font-size: 64px;
+                line-height: 60px;
+                margin-bottom: 40px;
+                text-align: center;
+                color: red;
+                max-width:550px;
+                
+            }
+            p{
+                font-size: 24px;
+                line-height: 32px;
+                font-weight: bold;
+                text-align: center;
+                margin: 0 auto;
+                max-width:450px;
+            }
+        }
+        .info-section{
+            display:flex;
+            margin-top: 120px;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(255, 255, 255,0.95);
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            gap:16px;
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.2);
+            .info-item{
+                display:flex;
+                align-items: center;
+                gap:12px;
+                    .info-icon{
+                        height:50px;
+                        width:50px;
+                        object-fit: contain;
+                    }
+                    .info-text{
+                        display: flex;
+                        flex-direction: column;
+                        .info-number{
+                            font-size: 24px;
+                            font-weight: bold;
+                            color:red;
+                        }
+                        .info-label{
+                            font-size: 16px;
+                            color: black;
+                            font-weight: 500;
+                        }
+                    }
+                }
+            }    
+               
+            
+                
+            
+        }
+        
+        
+    }
+
+}
